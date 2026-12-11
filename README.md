@@ -3,35 +3,170 @@
 ![](https://komarev.com/ghpvc/?username=logictinkerer&label=PROFILE+VIEWS)
 
 ```python
-class Abdelsalam:
+
+from dataclasses import dataclass
+from enum import Enum, auto
+from typing import Final
+
+
+class SystemStatus(Enum):
+    ONLINE = auto()
+    IN_DEVELOPMENT = auto()
+    CLASSIFIED = auto()
+
+
+@dataclass(frozen=True)
+class Project:
+    designation: str
+    codename: str
+    status: SystemStatus
+    repository: str
+
+
+class IronUnlimited:
+    """
+    IRON UNLIMITED
+    Advanced Research & Development
+    Personnel: Gareth // MK42
+    """
+
+    GITHUB: Final = (
+        "https://github.com/theinvincibleironman-mk42/"
+    )
 
     def __init__(self):
-        self.alias = 'Abdelsalam Alp'
-        self.everything = 'Computer Networking'
-        self.role = 'Network Administrator'
-        self.passion = ['Network Security', 'Network Operations', 'Network Automation']
-        self.goal = 'Enhancing InterPlanetary Networks'
-        self.github_url = 'https://github.com/garethofthesoo/'
+        self.identity = {
+            "name": "Gareth",
+            "alias": "The Invincible Iron Man",
+            "designation": "MK42",
+            "division": "Advanced Research & Development",
+            "clearance": "LEVEL 7",
+        }
 
-    def say_hello(self):
-        print(f'I am {self.alias}. I build what must endure, by the will of Allah.\n'
-              f'{self.everything} is not a vocation. For me, it\'s everything.\n'
-              f'Python is my zulfiqar — the sword I wield to cut through any problem inshaAllah...')
+        self.expertise = (
+            "Computer Networking",
+            "Network Security",
+            "Network Operations",
+            "Network Automation",
+        )
 
-    def showcase_projects(self):
-        projects = [
-            {'name': 'Arena', 'repo_suffix': 'Arena-Chat-App'},
-            {'name': 'Stellar Stream', 'repo_suffix': 'Stellar-Stream'},
-            {'name': 'Extremis', 'repo_suffix': 'Extremis'}
-        ]
-        print('\nA man is known by what he builds, not what he claims')
-        for project in projects:
-            print(f'- {project["name"]}: {self.github_url}{project["repo_suffix"]}')
+        self.directives = (
+            "Engineer beyond conventional limitations.",
+            "Automate what shouldn't require human intervention.",
+            "Secure everything. Assume nothing.",
+            "If it doesn't exist, build it.",
+        )
+
+        self.arc_reactor = {
+            "power_source": "Python",
+            "intelligence": "Engineering",
+            "operating_mode": "Continuous Innovation",
+            "limitations": None,
+        }
+
+        self.projects = (
+            Project(
+                "MK-I",
+                "ARENA",
+                SystemStatus.ONLINE,
+                "Arena-Chat-App",
+            ),
+            Project(
+                "MK-II",
+                "STELLAR STREAM",
+                SystemStatus.ONLINE,
+                "Stellar-Stream",
+            ),
+            Project(
+                "MK-III",
+                "EXTREMIS",
+                SystemStatus.IN_DEVELOPMENT,
+                "Extremis",
+            ),
+        )
+
+    def initialize(self) -> None:
+        print("=" * 62)
+        print("             I R O N   U N L I M I T E D")
+        print("             ADVANCED RESEARCH & DEVELOPMENT")
+        print("=" * 62)
+
+        print("\n[ PERSONNEL IDENTIFICATION ]")
+
+        for key, value in self.identity.items():
+            print(f"{key.upper():<16} :: {value}")
+
+        print("\n[ PERSONAL LOG ]")
+        print(
+            "Well, hello there. I'm Gareth.\n"
+            "The Invincible Iron Man, if we're being formal.\n\n"
+            "I have a habit of turning complicated problems "
+            "into interesting engineering projects.\n"
+            "Networks, security, automation. You know, "
+            "the usual Tuesday afternoon.\n\n"
+            "They call it overengineering.\n"
+            "I call it having standards."
+        )
+
+    def run_diagnostics(self) -> None:
+        print("\n[ ARC REACTOR // SYSTEM DIAGNOSTICS ]")
+
+        for system, value in self.arc_reactor.items():
+            status = value if value is not None else "UNDEFINED"
+            print(f"{system.upper():<20} :: {status}")
+
+        print("\n[ TECHNICAL SPECIALIZATIONS ]")
+
+        for skill in self.expertise:
+            print(f"  [+] {skill}")
+
+    def display_directives(self) -> None:
+        print("\n[ PRIMARY DIRECTIVES ]")
+
+        for index, directive in enumerate(
+            self.directives, start=1
+        ):
+            print(f"  {index:02d}. {directive}")
+
+    def access_lab(self) -> None:
+        print("\n[ IRON UNLIMITED // PROJECT ARCHIVE ]")
+
+        for project in self.projects:
+            print(
+                f"\n  DESIGNATION : {project.designation}"
+                f"\n  CODENAME    : {project.codename}"
+                f"\n  STATUS      : {project.status.name}"
+                f"\n  SOURCE      : "
+                f"{self.GITHUB}{project.repository}"
+            )
+
+    def activate_helen(self) -> None:
+        print("\n[ HELEN // ARTIFICIAL INTELLIGENCE ]")
+        print("HELEN: Good morning, sir.")
+        print("HELEN: All systems are operational.")
+        print("HELEN: Three projects are on your radar.")
+        print("GARETH: Only three? I'm losing my touch.")
+        print("HELEN: Shall I be concerned, sir?")
+        print("GARETH: Not even slightly.")
+
+    def execute(self) -> None:
+        self.initialize()
+        self.run_diagnostics()
+        self.display_directives()
+        self.access_lab()
+        self.activate_helen()
+
+        print("\n" + "=" * 62)
+        print("HELEN  : All systems nominal, sir.")
+        print("GARETH : Naturally.")
+        print("STATUS : INVENTION IN PROGRESS.")
+        print("=" * 62)
 
 
-abdelsalamalp = Abdelsalam()
-abdelsalamalp.say_hello()
-abdelsalamalp.showcase_projects()
+if __name__ == "__main__":
+    iron_man = IronUnlimited()
+    iron_man.execute()
+
 ```
 ## 🐍 I am a Pythonista and a Pythoneer
 
@@ -39,8 +174,8 @@ abdelsalamalp.showcase_projects()
     <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python Logo" width="65" height="65" />
 </div>
 
-Python is a language of understanding. When I use it, my thoughts find order instead of noise.
-Clarity is not convenience — it is a form of knowledge, and it is precious. 💻
+Python is just another tool in the workshop. The real fun begins when you start building things nobody thought possible.
+I don't chase perfection. I engineer it. And if something breaks? Well, that's just an opportunity for an upgrade. 💻
 
 
 ## 🛠️ Computational Core 
