@@ -171,7 +171,7 @@ if __name__ == "__main__":
 ## 🐍 I am a Pythonista and a Pythoneer
 
 <div align="center">
-    <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python Logo" width="65" height="65" />
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="65" height="65" />
 </div>
 
 Python is just another tool in the workshop. The real fun begins when you start building things nobody thought possible.
